@@ -1,0 +1,32 @@
+# --- Archivos compilados y ejecutables ---
+*.exe
+*.o
+*.ppu
+*.a
+*.so
+*.dylib
+*.dll
+*.compiled
+*.dcu
+*.bpl
+*.dcp
+
+# --- Carpetas de salida y respaldo de Free Pascal / Lazarus ---
+lib/
+backup/
+*.bak
+*~
+
+# --- Archivos temporales y locales del IDE (Lazarus / Delphi) ---
+*.lps
+*.identcache
+*.local
+*.tvsconfig
+*.stat
+__history/
+__recovery/
+
+# --- Sistemas Operativos ---
+.DS_Store
+Thumbs.db
+desktop.ini
