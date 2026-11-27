@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<CONFIG>
-  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\i386-win32\fpc.exe" Date="1556502949"/>
-  <Params Value="-MObjFPC -Scghi -O1 -gw3 -gl -WG -l -vewnhibq -FiD:\PASCAL\PRACTICOU6-SF-225037076\lib\i386-win32 -FuD:\PASCAL\PRACTICOU6-SF-225037076\ -FuC:\lazarus\lcl\units\i386-win32\win32 -FuC:\lazarus\lcl\units\i386-win32 -FuC:\lazarus\components\freetype\lib\i386-win32 -FuC:\lazarus\components\lazutils\lib\i386-win32 -FuC:\lazarus\packager\units\i386-win32 -FUD:\PASCAL\PRACTICOU6-SF-225037076\lib\i386-win32\ -FED:\PASCAL\PRACTICOU6-SF-225037076\ -oD:\PASCAL\PRACTICOU6-SF-225037076\T6E02.exe -dLCL -dLCLwin32 T6E02.lpr"/>
-</CONFIG>
