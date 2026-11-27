@@ -1,0 +1,86 @@
+object Form1: TForm1
+  Left = 929
+  Height = 279
+  Top = 109
+  Width = 414
+  Caption = 'Form1'
+  ClientHeight = 279
+  ClientWidth = 414
+  Menu = MainMenu1
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object Memo1: TMemo
+    Left = 0
+    Height = 279
+    Top = 0
+    Width = 414
+    Align = alClient
+    Lines.Strings = (
+      'Memo1'
+    )
+    TabOrder = 0
+  end
+  object MainMenu1: TMainMenu
+    Left = 368
+    Top = 8
+    object MenuItem1: TMenuItem
+      Caption = 'ARCHIVO'
+      object MenuItem2: TMenuItem
+        Caption = 'NUEVO'
+        OnClick = MenuItem2Click
+      end
+      object MenuItem3: TMenuItem
+        Caption = 'ABRIR'
+        OnClick = MenuItem3Click
+      end
+      object MenuItem4: TMenuItem
+        Caption = 'GUARDAR'
+        OnClick = MenuItem4Click
+      end
+      object MenuItem5: TMenuItem
+        Caption = 'GUARDAR COMO'
+        OnClick = MenuItem5Click
+      end
+      object Separator1: TMenuItem
+        Caption = '-'
+      end
+      object MenuItem6: TMenuItem
+        Caption = 'SALIR'
+        OnClick = MenuItem6Click
+      end
+    end
+    object MenuItem7: TMenuItem
+      Caption = 'EDITAR'
+      object MenuItem8: TMenuItem
+        Caption = 'CONTAR PALABRAS'
+        OnClick = MenuItem8Click
+      end
+      object MenuItem9: TMenuItem
+        Caption = 'CONTAR PARRAFOS'
+        OnClick = MenuItem9Click
+      end
+      object MenuItem10: TMenuItem
+        Caption = 'BUSCAR PALABRA'
+        OnClick = MenuItem10Click
+      end
+      object MenuItem13: TMenuItem
+        Caption = 'REEMPLAZAR PALABRA'
+        OnClick = MenuItem13Click
+      end
+      object MenuItem14: TMenuItem
+        Caption = 'MEZCLAR'
+        OnClick = MenuItem14Click
+      end
+    end
+  end
+  object OpenDialog1: TOpenDialog
+    Filter = 'Todos|*.*|Textos|*.txt|Pascal|*.pas|Proyecto|*.lpr'
+    Left = 272
+    Top = 8
+  end
+  object SaveDialog1: TSaveDialog
+    Filter = 'Todos|*.*|Textos|*.txt|Pascal|*.pas|Proyecto|*.lpr'
+    Left = 272
+    Top = 64
+  end
+end
